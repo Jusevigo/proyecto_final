@@ -1,0 +1,9 @@
+{
+    "alerta": false,
+    "decision": "no_emitir_alerta",
+    "exposicion_recomendada": null,
+    "id_prediccion": "a38bd37a-9b6d-40de-924c-72452be00021",
+    "probabilidad": 0.16,
+    "sesiones_de_reduccion": 0,
+    "version_modelo": 1
+}

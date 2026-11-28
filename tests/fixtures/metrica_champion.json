@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "run_id": "a8e534f4bdb442e784182ef2aa660bf8",
+  "roc_auc_test": 0.6338297872340425,
+  "tolerancia_absoluta": 1e-08
+}

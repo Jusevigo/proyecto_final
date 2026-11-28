@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Construir la imagen de la API
+        run: docker build -t pset4-api:ci ./api
+
+      - name: Ejecutar pytest dentro de la imagen
+        run: |
+          docker run --rm \
+            --volume "${{ github.workspace }}/tests:/app/tests:ro" \
+            --volume "${{ github.workspace }}/docs/ejemplos:/app/docs/ejemplos:ro" \
+            pset4-api:ci \
+            sh -c 'python -m pip install pytest httpx && python -m pytest -q /app/tests'
