@@ -106,7 +106,7 @@ services:
     restart: unless-stopped
 
   api:
-    image: ghcr.io/jusevigo/proyecto_final-api:53b5b692ffd84f3bbaec19ced15a64881428ef24
+    image: ghcr.io/jusevigo/proyecto_final-api:0b319f8b175cfedd3ea1d2663ccc4c1d0faeda6e
     environment:
       MLFLOW_TRACKING_URI: http://mlflow:5000
       SNOWFLAKE_ACCOUNT: ${SNOWFLAKE_ACCOUNT:?Define SNOWFLAKE_ACCOUNT en .env}
@@ -118,6 +118,8 @@ services:
     depends_on:
       - mlflow
     restart: unless-stopped
+    volumes:
+      - ./salidas/telemetria:/app/telemetria
 
 
   tablero:
