@@ -1,0 +1,1189 @@
+RUN_ID,VERSION_MODELO,SIMBOLO,ESCENARIO,LOTE,FECHA_SIMULADA,TIPO_METRICA,METRICA,FEATURE,VALOR,UMBRAL,N_OBSERVACIONES,DETALLE,TIMESTAMP_REGISTRO
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,RET_LAG_1,0.12616438356164383,,100,"{
+  ""p_valor"": 0.08337006868343276
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,RANGO_INTRADIA_REL,0.10714819427148194,,100,"{
+  ""p_valor"": 0.2001837498555635
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,RET_LAG_2,0.12616438356164383,,100,"{
+  ""p_valor"": 0.08337006868343276
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,RET_LAG_4,0.11585305105853051,,100,"{
+  ""p_valor"": 0.13648213695987474
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,GAP_APERTURA,0.1501494396014944,,100,"{
+  ""p_valor"": 0.022498346490885626
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,chi_cuadrado,MES,135.01262670071014,,100,"{
+  ""frecuencia_esperada_minima"": 7.518115942028985,
+  ""p_valor"": 1.679027488456594e-23
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,RET_LAG_4,0.15546295638441954,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,VOL_HIST_60,1.610964989449217,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,RET_LAG_2,0.19540517209462924,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,RET_LAG_3,0.12616438356164383,,100,"{
+  ""p_valor"": 0.08337006868343276
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,RANGO_INTRADIA_REL,0.12105946248168432,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,RET_LAG_1,0.19540517209462924,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,RET_LAG_3,0.19540517209462924,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,ABS_RET_1,0.12442092154420921,,100,"{
+  ""p_valor"": 0.09088456352360749
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,MOM_10,0.4341347391274131,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,ABS_RET_1,0.08095748724174481,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,VOLUMEN_REL_20,0.07190605200538074,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,VOL_HIST_60,0.42061021170610213,,100,"{
+  ""p_valor"": 4.756570187723006e-16
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,MOM_10,0.22074719800747197,,100,"{
+  ""p_valor"": 0.00012452090217608938
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,VOL_RATIO_5_20,0.1269489414694894,,100,"{
+  ""p_valor"": 0.08016201859349935
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,VOL_HIST_20,0.19107098381070983,,100,"{
+  ""p_valor"": 0.0014156353182320097
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,ABS_RET_0,0.1344209215442092,,100,"{
+  ""p_valor"": 0.05449859125719013
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,DIST_SMA_50,0.37608966376089664,,100,"{
+  ""p_valor"": 8.073982203531256e-13
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,DIST_SMA_20,0.48063976087746235,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,RET_LAG_0,0.12616438356164383,,100,"{
+  ""p_valor"": 0.08337006868343276
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,ABS_RET_0,0.09972337884681146,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,modelo,roc_auc,__LOTE__,0.3741176470588236,0.6254289565652075,95,"{
+  ""de_cv"": 0.048388878130016154,
+  ""estado"": ""evaluable"",
+  ""media_cv"": 0.7222067128252397
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,VOL_HIST_5,0.26108788179230547,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,GAP_APERTURA,0.10563513494877706,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,VOL_HIST_20,0.6083912859278224,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,VOL_HIST_5,0.1187920298879203,,100,"{
+  ""p_valor"": 0.11910874821603706
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,MES,2.045669213063223,0.25,100,"{
+  ""intervalos_o_categorias"": 12,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,DIST_SMA_20,0.22606475716064758,,100,"{
+  ""p_valor"": 7.752847720534033e-05
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,ks_d,VOLUMEN_REL_20,0.08357409713574097,,100,"{
+  ""p_valor"": 0.4809043778840349
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,DIST_SMA_50,1.2645186067847474,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,VOL_RATIO_5_20,0.14613695456269196,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,7,2026-04-30,datos,psi,RET_LAG_0,0.1966611516858845,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:14:19.635000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,ABS_RET_1,0.1717683686176837,,100,"{
+  ""p_valor"": 0.005675746279460235
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,VOL_HIST_60,0.37359900373599003,,100,"{
+  ""p_valor"": 1.189894562785231e-12
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,MOM_10,0.5699930993721957,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,DIST_SMA_20,0.2838480697384807,,100,"{
+  ""p_valor"": 2.094338040224696e-07
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,ABS_RET_0,0.16176836861768368,,100,"{
+  ""p_valor"": 0.010985022352270661
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,VOL_RATIO_5_20,0.24250539343611044,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,RET_LAG_3,0.10540473225404733,,100,"{
+  ""p_valor"": 0.21535183752032905
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,VOL_HIST_60,2.359182448586251,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,RET_LAG_2,0.10540473225404733,,100,"{
+  ""p_valor"": 0.21535183752032905
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,RANGO_INTRADIA_REL,0.10584059775840597,,100,"{
+  ""p_valor"": 0.21148221156908
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,RET_LAG_1,0.11540473225404732,,100,"{
+  ""p_valor"": 0.13930744131419803
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,ABS_RET_1,0.12626989033348843,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,VOLUMEN_REL_20,0.19041851423915213,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,VOL_HIST_5,0.1959651307596513,,100,"{
+  ""p_valor"": 0.0009718643307012614
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,MOM_10,0.22195516811955168,,100,"{
+  ""p_valor"": 0.00011192861336583893
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,DIST_SMA_20,0.549956174747306,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,ABS_RET_0,0.11129815413614104,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,DIST_SMA_50,0.4478206724782067,,100,"{
+  ""p_valor"": 3.099838871573127e-18
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,VOL_HIST_20,0.8599694655801469,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,VOL_HIST_5,0.37932620898314473,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,RET_LAG_0,0.10540473225404733,,100,"{
+  ""p_valor"": 0.21535183752032905
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,DIST_SMA_50,1.3747182221878769,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,RANGO_INTRADIA_REL,0.14279132755803783,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,RET_LAG_0,0.11610928080656414,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,RET_LAG_2,0.11610928080656414,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,RET_LAG_4,0.10540473225404733,,100,"{
+  ""p_valor"": 0.21535183752032905
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,RET_LAG_1,0.12074310317116402,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,RET_LAG_3,0.1182271716264394,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,VOLUMEN_REL_20,0.10814445828144459,,100,"{
+  ""p_valor"": 0.19189523242944986
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,GAP_APERTURA,0.12736386252428206,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,VOL_RATIO_5_20,0.1697758405977584,,100,"{
+  ""p_valor"": 0.006494576868823156
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,MES,1.8449263254679975,0.25,100,"{
+  ""intervalos_o_categorias"": 12,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,VOL_HIST_20,0.2521793275217933,,100,"{
+  ""p_valor"": 6.376920028561927e-06
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,modelo,roc_auc,__LOTE__,0.7077922077922078,0.6254289565652075,95,"{
+  ""de_cv"": 0.048388878130016154,
+  ""estado"": ""evaluable"",
+  ""media_cv"": 0.7222067128252397
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,psi,RET_LAG_4,0.13006190585549143,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,chi_cuadrado,MES,127.4375028718269,,100,"{
+  ""frecuencia_esperada_minima"": 7.518115942028985,
+  ""p_valor"": 5.740027646525294e-22
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,6,2025-12-04,datos,ks_d,GAP_APERTURA,0.11719800747198007,,100,"{
+  ""p_valor"": 0.12829430170140135
+}",2026-11-29 05:12:38.727000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,RET_LAG_3,0.06048158629525217,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,VOLUMEN_REL_20,0.08873901088739011,,101,"{
+  ""p_valor"": 0.39972225953998314
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,ABS_RET_1,0.06047013731954938,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,GAP_APERTURA,0.17840084692335395,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,DIST_SMA_20,0.4115138553649311,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,DIST_SMA_50,0.2044036595440366,,101,"{
+  ""p_valor"": 0.0004582735411401568
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,ABS_RET_0,0.06969298514025339,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,ABS_RET_1,0.08733030837330308,,101,"{
+  ""p_valor"": 0.4194765587674077
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,VOL_HIST_20,0.5181139840528264,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,RET_LAG_0,0.07582025325820253,,101,"{
+  ""p_valor"": 0.5987715170156395
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,VOL_RATIO_5_20,0.17544665425446654,,101,"{
+  ""p_valor"": 0.004155131010711595
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,RET_LAG_1,0.07161375365583547,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,ABS_RET_0,0.08733030837330308,,101,"{
+  ""p_valor"": 0.4194765587674077
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,GAP_APERTURA,0.20845098208450982,,101,"{
+  ""p_valor"": 0.0003276354492984321
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,chi_cuadrado,MES,120.19922186980457,,101,"{
+  ""frecuencia_esperada_minima"": 7.712948988831874,
+  ""p_valor"": 1.653208537291559e-20
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,VOL_HIST_20,0.22545713475457135,,101,"{
+  ""p_valor"": 7.419345504980476e-05
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,VOL_RATIO_5_20,0.3332175239574338,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,RET_LAG_0,0.0785097149329416,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,MOM_10,0.2198269651165042,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,RANGO_INTRADIA_REL,0.15053607369484712,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,RET_LAG_2,0.06048158629525217,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,RET_LAG_4,0.06961181825376019,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,VOL_HIST_5,0.1368599188685992,,101,"{
+  ""p_valor"": 0.04612233568730869
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,DIST_SMA_20,0.12391033623910336,,101,"{
+  ""p_valor"": 0.09047784298407624
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,MOM_10,0.12029148120291482,,101,"{
+  ""p_valor"": 0.10789699795247858
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,DIST_SMA_50,0.7777986130123228,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,VOL_HIST_60,0.5292652552926526,,101,"{
+  ""p_valor"": 4.654417011654130e-26
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,RET_LAG_4,0.06591926315919264,,101,"{
+  ""p_valor"": 0.7624290982606784
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,modelo,roc_auc,__LOTE__,0.8963068181818182,0.6254289565652075,96,"{
+  ""de_cv"": 0.048388878130016154,
+  ""estado"": ""evaluable"",
+  ""media_cv"": 0.7222067128252397
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,RET_LAG_2,0.06591926315919264,,101,"{
+  ""p_valor"": 0.7624290982606784
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,RET_LAG_3,0.06591926315919264,,101,"{
+  ""p_valor"": 0.7624290982606784
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,VOL_HIST_5,0.4411217526921297,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,VOL_HIST_60,1.804182088116917,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,MES,1.8001301354849402,0.25,101,"{
+  ""intervalos_o_categorias"": 12,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,psi,VOLUMEN_REL_20,0.07453329485832184,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,RANGO_INTRADIA_REL,0.12265267622652676,,101,"{
+  ""p_valor"": 0.09623717512991797
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,4,2025-02-18,datos,ks_d,RET_LAG_1,0.06591926315919264,,101,"{
+  ""p_valor"": 0.7624290982606784
+}",2026-11-29 05:10:11.964000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,RET_LAG_4,0.13521694635216946,,101,"{
+  ""p_valor"": 0.050457542599056326
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,VOL_HIST_60,0.710084707100847,,101,"{
+  ""p_valor"": 5.256911912457673e-50
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,RET_LAG_1,0.18193922149955535,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,DIST_SMA_20,0.33597400835974006,,101,"{
+  ""p_valor"": 2.354759613924876e-10
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,RANGO_INTRADIA_REL,0.27433633774336336,,101,"{
+  ""p_valor"": 5.279311862025834e-07
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,VOLUMEN_REL_20,0.09906230349062303,,101,"{
+  ""p_valor"": 0.27272187468275877
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,RET_LAG_4,0.16612591937619137,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,VOL_HIST_20,1.1203491427789434,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,RET_LAG_3,0.13284650382846505,,101,"{
+  ""p_valor"": 0.05729043462685789
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,DIST_SMA_50,0.41050577660505777,,101,"{
+  ""p_valor"": 2.020103057575286e-15
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,MOM_10,0.29088628040886283,,101,"{
+  ""p_valor"": 7.874416038441266e-08
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,ABS_RET_0,0.22548103666266087,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,MOM_10,0.6503801702167675,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,VOL_HIST_5,0.2400866799008668,,101,"{
+  ""p_valor"": 1.878509297398116e-05
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,RET_LAG_0,0.20062269932999424,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,DIST_SMA_20,0.9499451754379438,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,RET_LAG_2,0.18193922149955535,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,DIST_SMA_50,1.1341996513657153,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,VOL_RATIO_5_20,0.11736054442950376,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,ABS_RET_1,0.18903123189031232,,101,"{
+  ""p_valor"": 0.001540549281149946
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,VOLUMEN_REL_20,0.09769409955195922,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,RANGO_INTRADIA_REL,0.4036515905013376,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,modelo,roc_auc,__LOTE__,0.6133720930232558,0.6254289565652075,96,"{
+  ""de_cv"": 0.048388878130016154,
+  ""estado"": ""evaluable"",
+  ""media_cv"": 0.7222067128252397
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,ABS_RET_1,0.2170051488227238,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,ABS_RET_0,0.18934256439342564,,101,"{
+  ""p_valor"": 0.0015046102542081784
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,VOL_HIST_20,0.3987491214874912,,101,"{
+  ""p_valor"": 1.509388451390092e-14
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,chi_cuadrado,MES,136.08430480031956,,101,"{
+  ""frecuencia_esperada_minima"": 7.5910051313009355,
+  ""p_valor"": 1.017562180473015e-23
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,RET_LAG_1,0.12294551372945514,,101,"{
+  ""p_valor"": 0.09494137372043054
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,VOL_HIST_60,2.8558985399629844,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,RET_LAG_0,0.13284650382846505,,101,"{
+  ""p_valor"": 0.05729043462685789
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,MES,2.0514175320427612,0.25,101,"{
+  ""intervalos_o_categorias"": 12,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,GAP_APERTURA,0.14799699147996992,,101,"{
+  ""p_valor"": 0.02448090466095608
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,RET_LAG_2,0.13284650382846505,,101,"{
+  ""p_valor"": 0.05729043462685789
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,RET_LAG_3,0.17427119879230302,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,VOL_HIST_5,0.48226190869737373,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,psi,GAP_APERTURA,0.1358663942115328,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,2,2024-04-26,datos,ks_d,VOL_RATIO_5_20,0.08370837083708371,,101,"{
+  ""p_valor"": 0.47285229110126814
+}",2026-11-29 05:06:32.917000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,RET_LAG_1,0.11555676115556761,,101,"{
+  ""p_valor"": 0.13481320338102515
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,RET_LAG_3,0.10536639302227,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,VOL_HIST_20,1.0741803915100203,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,VOL_HIST_5,0.7868831589316678,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,RET_LAG_1,0.0998676134410854,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,VOL_HIST_60,0.6341843088418431,,101,"{
+  ""p_valor"": 1.394239156329978e-38
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,GAP_APERTURA,0.21299807788807362,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,RET_LAG_2,0.10536639302227,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,ABS_RET_0,0.20099556924175263,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,DIST_SMA_50,0.23963971739639717,,101,"{
+  ""p_valor"": 1.966969370846163e-05
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,RET_LAG_0,0.10522163720794755,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,ABS_RET_1,0.19543596220465306,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,RET_LAG_4,0.11226235429937612,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,VOL_RATIO_5_20,0.15882581408825813,,101,"{
+  ""p_valor"": 0.012611060727771161
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,RET_LAG_3,0.11586809365868093,,101,"{
+  ""p_valor"": 0.13289024869918364
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,RET_LAG_2,0.11555676115556761,,101,"{
+  ""p_valor"": 0.13481320338102515
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,RANGO_INTRADIA_REL,0.2345272264476316,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,chi_cuadrado,MES,141.57752101929458,,101,"{
+  ""frecuencia_esperada_minima"": 7.5910051313009355,
+  ""p_valor"": 7.778718854172633e-25
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,RANGO_INTRADIA_REL,0.17769687927696878,,101,"{
+  ""p_valor"": 0.0035414880366945994
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,GAP_APERTURA,0.10292467602924676,,101,"{
+  ""p_valor"": 0.23360018438479224
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,MES,2.094360847967962,0.25,101,"{
+  ""intervalos_o_categorias"": 12,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,MOM_10,0.11268912499021957,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,MOM_10,0.1350998113509981,,101,"{
+  ""p_valor"": 0.0507539547688703
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,ABS_RET_1,0.14686571396865714,,101,"{
+  ""p_valor"": 0.026181866978494985
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,VOL_HIST_5,0.23827725238277253,,101,"{
+  ""p_valor"": 2.238913729154313e-05
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,VOLUMEN_REL_20,0.12446826874468268,,101,"{
+  ""p_valor"": 0.08800158043324051
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,DIST_SMA_50,1.2236889321097797,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,VOLUMEN_REL_20,0.26193103785782007,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,VOL_RATIO_5_20,0.41956606010577946,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,VOL_HIST_60,2.3626001312898994,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,RET_LAG_4,0.11555676115556761,,101,"{
+  ""p_valor"": 0.13481320338102515
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,ABS_RET_0,0.15676670406766705,,101,"{
+  ""p_valor"": 0.014364392966311305
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,psi,DIST_SMA_20,0.11700600311643915,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,DIST_SMA_20,0.15503125655031255,,101,"{
+  ""p_valor"": 0.015994936779975735
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,VOL_HIST_20,0.3397254108972541,,101,"{
+  ""p_valor"": 1.389912829394846e-10
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,modelo,roc_auc,__LOTE__,,0.6254289565652075,96,"{
+  ""de_cv"": 0.048388878130016154,
+  ""estado"": ""no_evaluable"",
+  ""media_cv"": 0.7222067128252397
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,1,2023-11-30,datos,ks_d,RET_LAG_0,0.11555676115556761,,101,"{
+  ""p_valor"": 0.13481320338102515
+}",2026-11-29 05:03:22.536000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,VOL_HIST_20,0.21447073474470735,,100,"{
+  ""p_valor"": 0.00021459221704620536
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,VOL_HIST_20,0.9363617749733277,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,VOLUMEN_REL_20,0.0886799501867995,,100,"{
+  ""p_valor"": 0.4063870086846237
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,VOLUMEN_REL_20,0.07186778362779109,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,RANGO_INTRADIA_REL,0.23983810709838108,,100,"{
+  ""p_valor"": 2.151385254792892e-05
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,RANGO_INTRADIA_REL,0.3392613711944901,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,RET_LAG_0,0.09420921544209215,,100,"{
+  ""p_valor"": 0.3339324969896901
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,RET_LAG_0,0.1012547750434093,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,RET_LAG_1,0.10420921544209215,,100,"{
+  ""p_valor"": 0.22624726488394215
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,RET_LAG_1,0.0948019454660017,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,RET_LAG_2,0.0947571606475716,,100,"{
+  ""p_valor"": 0.32724928006446596
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,RET_LAG_2,0.08927729818939356,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,RET_LAG_3,0.0947571606475716,,100,"{
+  ""p_valor"": 0.32724928006446596
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,RET_LAG_3,0.08927729818939356,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,RET_LAG_4,0.09506849315068493,,100,"{
+  ""p_valor"": 0.3234927982265211
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,RET_LAG_4,0.1080431897944602,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,ABS_RET_0,0.06582814445828145,,100,"{
+  ""p_valor"": 0.7688785903632018
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,ABS_RET_0,0.044938812264639444,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,ABS_RET_1,0.06165628891656289,,100,"{
+  ""p_valor"": 0.8316670409804978
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,ABS_RET_1,0.04153205580790657,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,VOL_HIST_5,0.12496886674968867,,100,"{
+  ""p_valor"": 0.08846419469554578
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,VOL_HIST_5,0.2655823045049376,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,VOL_HIST_60,0.290560398505604,,100,"{
+  ""p_valor"": 9.609631257595310e-08
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,VOL_HIST_60,1.6496861095387096,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,VOL_RATIO_5_20,0.12183063511830636,,100,"{
+  ""p_valor"": 0.10309256976701286
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,VOL_RATIO_5_20,0.10957056470827076,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,DIST_SMA_20,0.24895392278953923,,100,"{
+  ""p_valor"": 8.817185616043662e-06
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,DIST_SMA_20,0.41709247340967953,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,DIST_SMA_50,0.2169364881693649,,100,"{
+  ""p_valor"": 0.00017361609163943912
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,DIST_SMA_50,0.4934814675370058,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,MOM_10,0.1890161892901619,,100,"{
+  ""p_valor"": 0.0016529831192153874
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,MOM_10,0.1861519351641063,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,ks_d,GAP_APERTURA,0.07931506849315069,,100,"{
+  ""p_valor"": 0.5477292026000748
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,GAP_APERTURA,0.15912605498105367,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,chi_cuadrado,MES,138.9671489544816,,100,"{
+  ""frecuencia_esperada_minima"": 7.518115942028985,
+  ""p_valor"": 2.641863812007473e-24
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,datos,psi,MES,2.0807746157670013,0.25,100,"{
+  ""intervalos_o_categorias"": 12,
+  ""suavizado"": 0.5
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,8,2026-09-23,modelo,roc_auc,__LOTE__,0.4248417721518987,0.6254289565652075,95,"{
+  ""de_cv"": 0.048388878130016154,
+  ""estado"": ""evaluable"",
+  ""media_cv"": 0.7222067128252397
+}",2026-11-29 04:55:33.515000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,ABS_RET_0,0.06582814445828145,,100,"{
+  ""p_valor"": 0.7688785903632018
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,ABS_RET_0,0.044938812264639444,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,chi_cuadrado,MES,138.9671489544816,,100,"{
+  ""frecuencia_esperada_minima"": 7.518115942028985,
+  ""p_valor"": 2.641863812007473e-24
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,GAP_APERTURA,0.15912605498105367,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,MOM_10,0.1890161892901619,,100,"{
+  ""p_valor"": 0.0016529831192153874
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,MOM_10,0.1861519351641063,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,VOL_HIST_5,0.2655823045049376,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,ABS_RET_1,0.06165628891656289,,100,"{
+  ""p_valor"": 0.8316670409804978
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,DIST_SMA_20,0.24895392278953923,,100,"{
+  ""p_valor"": 8.817185616043662e-06
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,VOLUMEN_REL_20,0.07186778362779109,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,VOL_HIST_60,1.6496861095387096,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,VOL_RATIO_5_20,0.12183063511830636,,100,"{
+  ""p_valor"": 0.10309256976701286
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,RET_LAG_4,0.09506849315068493,,100,"{
+  ""p_valor"": 0.3234927982265211
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,DIST_SMA_50,0.4934814675370058,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,RET_LAG_1,0.10420921544209215,,100,"{
+  ""p_valor"": 0.22624726488394215
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,RANGO_INTRADIA_REL,0.3392613711944901,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,RET_LAG_0,0.09420921544209215,,100,"{
+  ""p_valor"": 0.3339324969896901
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,DIST_SMA_50,0.2169364881693649,,100,"{
+  ""p_valor"": 0.00017361609163943912
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,RET_LAG_2,0.0947571606475716,,100,"{
+  ""p_valor"": 0.32724928006446596
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,VOL_HIST_20,3.7734598238061894,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,DIST_SMA_20,0.41709247340967953,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,RANGO_INTRADIA_REL,0.23983810709838108,,100,"{
+  ""p_valor"": 2.151385254792892e-05
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,VOLUMEN_REL_20,0.0886799501867995,,100,"{
+  ""p_valor"": 0.4063870086846237
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,RET_LAG_3,0.08927729818939356,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,RET_LAG_1,0.0948019454660017,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,modelo,roc_auc,__LOTE__,0.3971518987341772,0.6254289565652075,95,"{
+  ""de_cv"": 0.048388878130016154,
+  ""estado"": ""evaluable"",
+  ""media_cv"": 0.7222067128252397
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,MES,2.0807746157670013,0.25,100,"{
+  ""intervalos_o_categorias"": 12,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,RET_LAG_4,0.1080431897944602,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,RET_LAG_3,0.0947571606475716,,100,"{
+  ""p_valor"": 0.32724928006446596
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,ABS_RET_1,0.04153205580790657,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,RET_LAG_2,0.08927729818939356,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,VOL_HIST_60,0.290560398505604,,100,"{
+  ""p_valor"": 9.609631257595310e-08
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,VOL_HIST_5,0.12496886674968867,,100,"{
+  ""p_valor"": 0.08846419469554578
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,VOL_HIST_20,0.8172478206724783,,100,"{
+  ""p_valor"": 1.399452894468614e-70
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,RET_LAG_0,0.1012547750434093,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,psi,VOL_RATIO_5_20,0.10957056470827076,0.25,100,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,deriva_vol_hist_20_x2,8,2026-09-23,datos,ks_d,GAP_APERTURA,0.07931506849315069,,100,"{
+  ""p_valor"": 0.5477292026000748
+}",2026-11-29 04:56:30.240000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,RET_LAG_2,0.15701567060245414,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,VOLUMEN_REL_20,0.13086424342406838,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,VOLUMEN_REL_20,0.11478921864789218,,101,"{
+  ""p_valor"": 0.1397445382091113
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,RET_LAG_3,0.139082401390824,,101,"{
+  ""p_valor"": 0.0408233766061535
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,ABS_RET_0,0.06951962319519624,,101,"{
+  ""p_valor"": 0.7038679532109509
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,GAP_APERTURA,0.11101192130283612,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,ABS_RET_0,0.027458924529132834,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,ABS_RET_1,0.06951962319519624,,101,"{
+  ""p_valor"": 0.7038679532109509
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,RET_LAG_3,0.14887039118634252,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,VOL_RATIO_5_20,0.16485826664858266,,101,"{
+  ""p_valor"": 0.008543275312568578
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,VOL_HIST_5,0.1063709110637091,,101,"{
+  ""p_valor"": 0.20252509808276925
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,RET_LAG_0,0.1441433441243098,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,RET_LAG_2,0.139082401390824,,101,"{
+  ""p_valor"": 0.0408233766061535
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,DIST_SMA_20,0.30234352604820597,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,DIST_SMA_20,0.23328976733289766,,101,"{
+  ""p_valor"": 3.604551727427983e-05
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,RET_LAG_1,0.139082401390824,,101,"{
+  ""p_valor"": 0.0408233766061535
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,VOL_HIST_60,2.402875686775544,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,VOL_HIST_20,0.27321430773214306,,101,"{
+  ""p_valor"": 5.982700860279897e-07
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,RANGO_INTRADIA_REL,0.13068875380688755,,101,"{
+  ""p_valor"": 0.06410944074806645
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,VOL_RATIO_5_20,0.3360145166500408,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,RET_LAG_4,0.1498102539290469,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,GAP_APERTURA,0.14089799390897995,,101,"{
+  ""p_valor"": 0.036866666066106314
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,VOL_HIST_5,0.13504613409192565,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,VOL_HIST_60,0.34277400342774006,,101,"{
+  ""p_valor"": 9.026580465619436e-11
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,MES,1.9190691010699918,0.25,101,"{
+  ""intervalos_o_categorias"": 12,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,DIST_SMA_50,0.25613109256131095,,101,"{
+  ""p_valor"": 3.765334545929742e-06
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,RET_LAG_0,0.139082401390824,,101,"{
+  ""p_valor"": 0.0408233766061535
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,DIST_SMA_50,0.6614917952303028,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,VOL_HIST_20,1.0616243826789424,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,chi_cuadrado,MES,133.96448704793318,,101,"{
+  ""frecuencia_esperada_minima"": 7.5910051313009355,
+  ""p_valor"": 2.739442306989428e-23
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,MOM_10,0.16303034413030343,,101,"{
+  ""p_valor"": 0.009634533071092745
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,ks_d,RET_LAG_4,0.139082401390824,,101,"{
+  ""p_valor"": 0.0408233766061535
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,RET_LAG_1,0.1441433441243098,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,MOM_10,0.30399072591122583,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,ABS_RET_1,0.031377777547486455,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,datos,psi,RANGO_INTRADIA_REL,0.13169255605099334,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,3,2024-09-20,modelo,roc_auc,__LOTE__,0.608984375,0.6254289565652075,96,"{
+  ""de_cv"": 0.048388878130016154,
+  ""estado"": ""evaluable"",
+  ""media_cv"": 0.7222067128252397
+}",2026-11-29 05:08:06.121000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,RANGO_INTRADIA_REL,0.4598614749142255,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,VOL_HIST_60,0.5421285279212853,,101,"{
+  ""p_valor"": 2.038160867544458e-27
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,RET_LAG_0,0.10910254043801135,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,RET_LAG_3,0.08755533087555331,,101,"{
+  ""p_valor"": 0.41629531514015694
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,VOL_RATIO_5_20,0.215076175571864,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,DIST_SMA_50,0.43990974439909747,,101,"{
+  ""p_valor"": 9.480358098372534e-18
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,ABS_RET_1,0.08831362588313627,,101,"{
+  ""p_valor"": 0.4056786121856898
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,RANGO_INTRADIA_REL,0.24893037248930372,,101,"{
+  ""p_valor"": 7.834959359970913e-06
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,RET_LAG_0,0.09344598843445988,,101,"{
+  ""p_valor"": 0.3377509694569464
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,VOL_RATIO_5_20,0.15008384400083843,,101,"{
+  ""p_valor"": 0.02165477338827324
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,RET_LAG_2,0.08755533087555331,,101,"{
+  ""p_valor"": 0.41629531514015694
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,RET_LAG_1,0.09344598843445988,,101,"{
+  ""p_valor"": 0.3377509694569464
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,RET_LAG_2,0.09962408038255816,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,DIST_SMA_20,0.35277742897019837,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,VOL_HIST_60,2.4040680704212094,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,ABS_RET_0,0.08800229338002294,,101,"{
+  ""p_valor"": 0.41003855301066255
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,RET_LAG_4,0.1057890733310719,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,GAP_APERTURA,0.14689126043900833,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,GAP_APERTURA,0.17761981677619817,,101,"{
+  ""p_valor"": 0.003566679853270118
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,RET_LAG_3,0.11114309709793406,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,RET_LAG_1,0.10910254043801135,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,MOM_10,0.2153976328189658,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,VOL_HIST_20,0.7356473318418487,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,ABS_RET_1,0.1584322240671296,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,RET_LAG_4,0.08755533087555331,,101,"{
+  ""p_valor"": 0.41629531514015694
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,DIST_SMA_50,1.384094496913551,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,chi_cuadrado,MES,113.32691334973043,,101,"{
+  ""frecuencia_esperada_minima"": 7.5910051313009355,
+  ""p_valor"": 3.959383676370178e-19
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,VOL_HIST_20,0.3155462806554628,,101,"{
+  ""p_valor"": 3.673148295524996e-09
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,VOL_HIST_5,0.1383330763795574,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,VOLUMEN_REL_20,0.020379109707518557,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,VOLUMEN_REL_20,0.05518599805185998,,101,"{
+  ""p_valor"": 0.9099676364733373
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,DIST_SMA_20,0.23434706484347065,,101,"{
+  ""p_valor"": 3.263346416246152e-05
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,modelo,roc_auc,__LOTE__,0.6323529411764707,0.6254289565652075,96,"{
+  ""de_cv"": 0.048388878130016154,
+  ""estado"": ""evaluable"",
+  ""media_cv"": 0.7222067128252397
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,MES,1.7389749315830767,0.25,101,"{
+  ""intervalos_o_categorias"": 12,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,MOM_10,0.14211558142115582,,101,"{
+  ""p_valor"": 0.03446485691644107
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,ks_d,VOL_HIST_5,0.1339007188390072,,101,"{
+  ""p_valor"": 0.05417511286497738
+}",2026-11-29 05:11:18.906000-08:00
+a8e534f4bdb442e784182ef2aa660bf8,1,AAPL,original_v1,5,2025-07-15,datos,psi,ABS_RET_0,0.16650454524050215,0.25,101,"{
+  ""intervalos_o_categorias"": 10,
+  ""suavizado"": 0.5
+}",2026-11-29 05:11:18.906000-08:00
