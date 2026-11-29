@@ -147,6 +147,10 @@ def modelo():
     return app.state.info_modelo
 
 
+def respaldo_forzado() -> bool:
+    return os.getenv("FORZAR_RESPALDO", "0").strip() == "1"
+
+
 @app.post("/predecir")
 def predecir(solicitud: SolicitudPrediccion):
     inicio = perf_counter()
@@ -154,7 +158,7 @@ def predecir(solicitud: SolicitudPrediccion):
     info_modelo = app.state.info_modelo
     id_prediccion = str(uuid4())
 
-    if modelo_cargado is None or info_modelo is None:
+    if respaldo_forzado() or modelo_cargado is None or info_modelo is None:
         info_modelo = {"nombre": "buy_and_hold", "version": None, "run_id": None}
         salida = {
             "id_prediccion": id_prediccion,
@@ -185,6 +189,11 @@ def predecir(solicitud: SolicitudPrediccion):
 
 @app.post("/interno/lotes")
 def procesar_lote(lote: SolicitudLote):
+    if respaldo_forzado():
+        raise HTTPException(
+            status_code=503,
+            detail="Respaldo forzado activo. La inferencia por lotes está suspendida.",
+        )
     modelo_cargado = app.state.modelo
     info = app.state.info_modelo
     if modelo_cargado is None or info is None:
