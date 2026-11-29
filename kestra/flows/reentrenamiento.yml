@@ -7,6 +7,13 @@ inputs:
     type: BOOL
     defaults: true
 
+  - id: escenario
+    type: SELECT
+    values:
+      - original_v1
+      - deriva_vol_hist_20_x2
+    defaults: original_v1
+
 tasks:
   - id: entrenar_y_registrar
     type: io.kestra.plugin.core.http.Request
@@ -24,7 +31,8 @@ tasks:
     body: |
       {
         "execution_id": "{{ execution.id }}",
-        "solo_verificar": {{ inputs.solo_verificar }}
+        "solo_verificar": {{ inputs.solo_verificar }},
+        "escenario": "{{ inputs.escenario }}"
       }
 
   - id: evidencia_disparador

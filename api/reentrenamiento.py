@@ -1,7 +1,7 @@
 import logging
 import os
 from threading import Lock
-from typing import Annotated
+from typing import Annotated, Literal
 
 from fastapi import APIRouter, HTTPException
 from mlflow import MlflowClient
@@ -27,15 +27,14 @@ SQL_DISPARADOR = """
     SELECT LOTE, VALOR, UMBRAL
     FROM PSET2_DB.OBT.MONITOREO
     WHERE SIMBOLO = 'AAPL'
-      AND ESCENARIO = 'original_v1'
       AND VERSION_MODELO = 1
       AND RUN_ID = %s
       AND TIPO_METRICA = 'modelo'
       AND METRICA = 'roc_auc'
       AND FEATURE = '__LOTE__'
       AND (
-          (LOTE = 7 AND FECHA_SIMULADA = TO_DATE(%s))
-          OR (LOTE = 8 AND FECHA_SIMULADA = TO_DATE(%s))
+          (LOTE = 7 AND ESCENARIO = 'original_v1' AND FECHA_SIMULADA = TO_DATE(%s))
+          OR (LOTE = 8 AND ESCENARIO = %s AND FECHA_SIMULADA = TO_DATE(%s))
       )
     ORDER BY LOTE
 """
@@ -46,13 +45,14 @@ class SolicitudReentrenamiento(BaseModel):
 
     execution_id: Annotated[str, Field(min_length=1, max_length=100)]
     solo_verificar: bool = True
+    escenario: Literal["original_v1", "deriva_vol_hist_20_x2"] = "original_v1"
 
 
-def verificar_disparador():
+def verificar_disparador(escenario: str):
     with abrir_conexion() as conexion, conexion.cursor() as cursor:
         cursor.execute(
             SQL_DISPARADOR,
-            (RUN_ID_CHAMPION, CIERRES[7], CIERRES[8]),
+            (RUN_ID_CHAMPION, CIERRES[7], escenario, CIERRES[8]),
         )
         filas = cursor.fetchall()
 
@@ -77,13 +77,14 @@ def verificar_disparador():
     ]
 
 
-def buscar_resultado_previo():
+def buscar_resultado_previo(escenario: str):
     uri = os.getenv("MLFLOW_TRACKING_URI", "http://127.0.0.1:5000")
     cliente = MlflowClient(tracking_uri=uri, registry_uri=uri)
     experimento = cliente.get_run(RUN_ID_CHAMPION).info.experiment_id
+    clave = CLAVE_REENTRENAMIENTO.replace(":original_v1:", f":{escenario}:")
     corridas = cliente.search_runs(
         experiment_ids=[experimento],
-        filter_string=f"tags.clave_reentrenamiento = '{CLAVE_REENTRENAMIENTO}'",
+        filter_string=f"tags.clave_reentrenamiento = '{clave}'",
         max_results=2,
     )
 
@@ -139,19 +140,23 @@ def reentrenar_lote8(solicitud: SolicitudReentrenamiento):
 
     try:
         respuesta = {
-            "disparador": verificar_disparador(),
+            "escenario": solicitud.escenario,
+            "disparador": verificar_disparador(solicitud.escenario),
             "execution_id": solicitud.execution_id,
         }
 
         if solicitud.solo_verificar:
             return {"modo": "verificacion", **respuesta}
 
-        anterior = buscar_resultado_previo()
+        anterior = buscar_resultado_previo(solicitud.escenario)
         if anterior is not None:
             return {"modo": "reutilizado", **respuesta, **anterior}
 
         preparar_entrenamiento()
-        resultado = registrar_challenger(execution_id=solicitud.execution_id)
+        resultado = registrar_challenger(
+            execution_id=solicitud.execution_id,
+            escenario=solicitud.escenario,
+        )
         return {"modo": "nuevo", **respuesta, **resultado}
 
     except HTTPException:

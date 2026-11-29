@@ -34,7 +34,10 @@ CLAVE_REENTRENAMIENTO = (
 URI_MLFLOW = os.getenv("MLFLOW_TRACKING_URI", "http://127.0.0.1:5000")
 
 
-def main(execution_id: str | None = None) -> dict:
+def main(
+    execution_id: str | None = None,
+    escenario: str = "original_v1",
+) -> dict:
     mlflow.set_tracking_uri(URI_MLFLOW)
     mlflow.set_registry_uri(URI_MLFLOW)
     cliente = MlflowClient(tracking_uri=URI_MLFLOW, registry_uri=URI_MLFLOW)
@@ -63,13 +66,15 @@ def main(execution_id: str | None = None) -> dict:
 
     tags = {
         "fase": "reentrenamiento",
-        "motivo": "ROC-AUC bajo en los lotes originales consecutivos 7 y 8",
+        "motivo": f"ROC-AUC bajo en lote 7 original y lote 8 ({escenario})",
         "run_id_champion": RUN_ID_CHAMPION,
         "decision_promocion": "pendiente_revision_humana",
     }
     if execution_id is not None:
         tags["kestra_execution_id"] = execution_id
-        tags["clave_reentrenamiento"] = CLAVE_REENTRENAMIENTO
+        tags["clave_reentrenamiento"] = CLAVE_REENTRENAMIENTO.replace(
+            ":original_v1:", f":{escenario}:"
+        )
 
     with mlflow.start_run(
         experiment_id=experiment_id,
@@ -93,9 +98,9 @@ def main(execution_id: str | None = None) -> dict:
         })
 
         for fila in comparacion:
-            escenario = fila["escenario"]
+            escenario_evaluado = fila["escenario"]
             mlflow.log_metrics({
-                f"{metrica}_{escenario}": float(valor)
+                f"{metrica}_{escenario_evaluado}": float(valor)
                 for metrica, valor in fila.items()
                 if metrica != "escenario"
             })
