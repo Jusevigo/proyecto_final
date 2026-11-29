@@ -106,7 +106,7 @@ services:
     restart: unless-stopped
 
   api:
-    image: ghcr.io/jusevigo/proyecto_final-api:d90cb8344b15f160400c0fa2268d5bd052af9bb6
+    image: ghcr.io/jusevigo/proyecto_final-api:53b5b692ffd84f3bbaec19ced15a64881428ef24
     environment:
       MLFLOW_TRACKING_URI: http://mlflow:5000
       SNOWFLAKE_ACCOUNT: ${SNOWFLAKE_ACCOUNT:?Define SNOWFLAKE_ACCOUNT en .env}
