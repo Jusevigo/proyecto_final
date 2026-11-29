@@ -1,0 +1,51 @@
+version: 2
+
+models:
+  - name: silver_aapl_daily
+    description: "Precios diarios de AAPL estandarizados para consumo analítico."
+
+    columns:
+      - name: SYMBOL
+        description: "Símbolo bursátil normalizado."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['AAPL']
+
+      - name: DATE
+        description: "Fecha de la sesión bursátil."
+        data_tests:
+          - not_null
+
+      - name: OPEN
+        data_tests:
+          - not_null
+
+      - name: HIGH
+        data_tests:
+          - not_null
+
+      - name: LOW
+        data_tests:
+          - not_null
+
+      - name: CLOSE
+        data_tests:
+          - not_null
+
+      - name: ADJ_CLOSE
+        data_tests:
+          - not_null
+
+      - name: VOLUME
+        data_tests:
+          - not_null
+
+      - name: SOURCE
+        data_tests:
+          - not_null
+
+      - name: INGESTED_AT
+        data_tests:
+          - not_null

@@ -1,0 +1,38 @@
+
+name: 'pset2_aapl'
+version: '1.0.0'
+config-version: 2
+
+profile: 'pset2_aapl'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  pset2_aapl:
+    bronze:
+      +materialized: view
+      +schema: BRONZE
+
+    silver:
+      +materialized: view
+      +schema: SILVER
+
+    gold:
+      +materialized: table
+      +schema: GOLD
+
+seeds:
+  pset2_aapl:
+    nasdaq_trading_calendar:
+      +schema: BRONZE
+      +column_types:
+        TRADE_DATE: DATE

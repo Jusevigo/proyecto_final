@@ -1,0 +1,419 @@
+id: aapl_ingestion
+namespace: pset2
+
+inputs:
+  - id: start_date
+    type: DATE
+    defaults: "2010-07-01"
+    displayName: "Fecha inicial"
+    description: "Primera fecha que se desea descargar."
+
+  - id: end_date
+    type: DATE
+    defaults: "2026-10-01"
+    displayName: "Fecha final"
+    description: "Fecha final exclusiva del período histórico."
+
+tasks:
+
+  # --------------------------------------------------
+  # 1. Ingesta de datos hacia RAW
+  # --------------------------------------------------
+
+  - id: ingest_aapl
+    type: io.kestra.plugin.scripts.shell.Commands
+
+    containerImage: pset2-ingesta:1.0
+
+    outputFiles:
+      - aapl_daily.csv
+
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+
+    env:
+      SNOWFLAKE_ACCOUNT: "{{ secret('SNOWFLAKE_ACCOUNT') }}"
+      SNOWFLAKE_USER: "{{ secret('SNOWFLAKE_USER') }}"
+      SNOWFLAKE_PASSWORD: "{{ secret('SNOWFLAKE_PASSWORD') }}"
+      SNOWFLAKE_ROLE: "{{ secret('SNOWFLAKE_ROLE') }}"
+      SNOWFLAKE_WAREHOUSE: "{{ secret('SNOWFLAKE_WAREHOUSE') }}"
+      SNOWFLAKE_DATABASE: "{{ secret('SNOWFLAKE_DATABASE') }}"
+      SNOWFLAKE_SCHEMA: "{{ secret('SNOWFLAKE_SCHEMA') }}"
+      START_DATE: "{{ inputs.start_date }}"
+      END_DATE: "{{ inputs.end_date }}"
+      OUTPUT_CSV_PATH: "aapl_daily.csv"
+
+    commands:
+      - python -u /app/ingesta/ingesta.py
+
+    retry:
+      type: exponential
+      interval: PT1M
+      maxInterval: PT8M
+      maxAttempts: 6
+      maxDuration: PT30M
+      warningOnRetry: true
+
+  # --------------------------------------------------
+  # 2. Verificar conexión de dbt con Snowflake
+  # --------------------------------------------------
+
+  - id: dbt_debug
+    type: io.kestra.plugin.scripts.shell.Commands
+
+    containerImage: pset2-dbt:1.0
+
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+
+    env:
+      SNOWFLAKE_ACCOUNT: "{{ secret('SNOWFLAKE_ACCOUNT') }}"
+      SNOWFLAKE_USER: "{{ secret('SNOWFLAKE_USER') }}"
+      SNOWFLAKE_PASSWORD: "{{ secret('SNOWFLAKE_PASSWORD') }}"
+      SNOWFLAKE_ROLE: "{{ secret('SNOWFLAKE_ROLE') }}"
+      SNOWFLAKE_WAREHOUSE: "{{ secret('SNOWFLAKE_WAREHOUSE') }}"
+      SNOWFLAKE_DATABASE: "{{ secret('SNOWFLAKE_DATABASE') }}"
+      SNOWFLAKE_SCHEMA: "{{ secret('SNOWFLAKE_SCHEMA') }}"
+
+    commands:
+      - dbt debug --project-dir /usr/app --profiles-dir /usr/app
+
+    retry:
+      type: exponential
+      interval: PT1M
+      maxInterval: PT8M
+      maxAttempts: 6
+      maxDuration: PT30M
+      warningOnRetry: true
+
+  # --------------------------------------------------
+  # 3. Cargar calendario bursátil NASDAQ
+  # --------------------------------------------------
+
+  - id: dbt_seed
+    type: io.kestra.plugin.scripts.shell.Commands
+
+    containerImage: pset2-dbt:1.0
+
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+
+    env:
+      SNOWFLAKE_ACCOUNT: "{{ secret('SNOWFLAKE_ACCOUNT') }}"
+      SNOWFLAKE_USER: "{{ secret('SNOWFLAKE_USER') }}"
+      SNOWFLAKE_PASSWORD: "{{ secret('SNOWFLAKE_PASSWORD') }}"
+      SNOWFLAKE_ROLE: "{{ secret('SNOWFLAKE_ROLE') }}"
+      SNOWFLAKE_WAREHOUSE: "{{ secret('SNOWFLAKE_WAREHOUSE') }}"
+      SNOWFLAKE_DATABASE: "{{ secret('SNOWFLAKE_DATABASE') }}"
+      SNOWFLAKE_SCHEMA: "{{ secret('SNOWFLAKE_SCHEMA') }}"
+
+    commands:
+      - >-
+        dbt seed
+        --project-dir /usr/app
+        --profiles-dir /usr/app
+        --select nasdaq_trading_calendar
+
+    retry:
+      type: exponential
+      interval: PT1M
+      maxInterval: PT8M
+      maxAttempts: 6
+      maxDuration: PT30M
+      warningOnRetry: true
+
+  # --------------------------------------------------
+  # 4. Validar calendario bursátil
+  # --------------------------------------------------
+
+  - id: dbt_test_calendar
+    type: io.kestra.plugin.scripts.shell.Commands
+
+    containerImage: pset2-dbt:1.0
+
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+
+    env:
+      SNOWFLAKE_ACCOUNT: "{{ secret('SNOWFLAKE_ACCOUNT') }}"
+      SNOWFLAKE_USER: "{{ secret('SNOWFLAKE_USER') }}"
+      SNOWFLAKE_PASSWORD: "{{ secret('SNOWFLAKE_PASSWORD') }}"
+      SNOWFLAKE_ROLE: "{{ secret('SNOWFLAKE_ROLE') }}"
+      SNOWFLAKE_WAREHOUSE: "{{ secret('SNOWFLAKE_WAREHOUSE') }}"
+      SNOWFLAKE_DATABASE: "{{ secret('SNOWFLAKE_DATABASE') }}"
+      SNOWFLAKE_SCHEMA: "{{ secret('SNOWFLAKE_SCHEMA') }}"
+
+    commands:
+      - >-
+        dbt test
+        --project-dir /usr/app
+        --profiles-dir /usr/app
+        --select nasdaq_trading_calendar
+        --exclude assert_silver_trading_continuity
+        --vars '{"start_date": "{{ inputs.start_date }}", "end_date": "{{ inputs.end_date }}"}'
+
+  # --------------------------------------------------
+  # 5. Construir Bronze
+  # --------------------------------------------------
+
+  - id: dbt_run_bronze
+    type: io.kestra.plugin.scripts.shell.Commands
+
+    containerImage: pset2-dbt:1.0
+
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+
+    env:
+      SNOWFLAKE_ACCOUNT: "{{ secret('SNOWFLAKE_ACCOUNT') }}"
+      SNOWFLAKE_USER: "{{ secret('SNOWFLAKE_USER') }}"
+      SNOWFLAKE_PASSWORD: "{{ secret('SNOWFLAKE_PASSWORD') }}"
+      SNOWFLAKE_ROLE: "{{ secret('SNOWFLAKE_ROLE') }}"
+      SNOWFLAKE_WAREHOUSE: "{{ secret('SNOWFLAKE_WAREHOUSE') }}"
+      SNOWFLAKE_DATABASE: "{{ secret('SNOWFLAKE_DATABASE') }}"
+      SNOWFLAKE_SCHEMA: "{{ secret('SNOWFLAKE_SCHEMA') }}"
+
+    commands:
+      - >-
+        dbt run
+        --project-dir /usr/app
+        --profiles-dir /usr/app
+        --select bronze_aapl_daily
+
+    retry:
+      type: exponential
+      interval: PT1M
+      maxInterval: PT8M
+      maxAttempts: 6
+      maxDuration: PT30M
+      warningOnRetry: true
+
+  # --------------------------------------------------
+  # 6. Validar Bronze
+  # --------------------------------------------------
+
+  - id: dbt_test_bronze
+    type: io.kestra.plugin.scripts.shell.Commands
+
+    containerImage: pset2-dbt:1.0
+
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+
+    env:
+      SNOWFLAKE_ACCOUNT: "{{ secret('SNOWFLAKE_ACCOUNT') }}"
+      SNOWFLAKE_USER: "{{ secret('SNOWFLAKE_USER') }}"
+      SNOWFLAKE_PASSWORD: "{{ secret('SNOWFLAKE_PASSWORD') }}"
+      SNOWFLAKE_ROLE: "{{ secret('SNOWFLAKE_ROLE') }}"
+      SNOWFLAKE_WAREHOUSE: "{{ secret('SNOWFLAKE_WAREHOUSE') }}"
+      SNOWFLAKE_DATABASE: "{{ secret('SNOWFLAKE_DATABASE') }}"
+      SNOWFLAKE_SCHEMA: "{{ secret('SNOWFLAKE_SCHEMA') }}"
+
+    commands:
+      - >-
+        dbt test
+        --project-dir /usr/app
+        --profiles-dir /usr/app
+        --select assert_bronze_preserves_raw
+
+  # --------------------------------------------------
+  # 7. Construir Silver
+  # --------------------------------------------------
+
+  - id: dbt_run_silver
+    type: io.kestra.plugin.scripts.shell.Commands
+
+    containerImage: pset2-dbt:1.0
+
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+
+    env:
+      SNOWFLAKE_ACCOUNT: "{{ secret('SNOWFLAKE_ACCOUNT') }}"
+      SNOWFLAKE_USER: "{{ secret('SNOWFLAKE_USER') }}"
+      SNOWFLAKE_PASSWORD: "{{ secret('SNOWFLAKE_PASSWORD') }}"
+      SNOWFLAKE_ROLE: "{{ secret('SNOWFLAKE_ROLE') }}"
+      SNOWFLAKE_WAREHOUSE: "{{ secret('SNOWFLAKE_WAREHOUSE') }}"
+      SNOWFLAKE_DATABASE: "{{ secret('SNOWFLAKE_DATABASE') }}"
+      SNOWFLAKE_SCHEMA: "{{ secret('SNOWFLAKE_SCHEMA') }}"
+
+    commands:
+      - >-
+        dbt run
+        --project-dir /usr/app
+        --profiles-dir /usr/app
+        --select silver_aapl_daily
+
+    retry:
+      type: exponential
+      interval: PT1M
+      maxInterval: PT8M
+      maxAttempts: 6
+      maxDuration: PT30M
+      warningOnRetry: true
+
+  # --------------------------------------------------
+  # 8. Validar Silver
+  # --------------------------------------------------
+
+  - id: dbt_test_silver
+    type: io.kestra.plugin.scripts.shell.Commands
+
+    containerImage: pset2-dbt:1.0
+
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+
+    env:
+      SNOWFLAKE_ACCOUNT: "{{ secret('SNOWFLAKE_ACCOUNT') }}"
+      SNOWFLAKE_USER: "{{ secret('SNOWFLAKE_USER') }}"
+      SNOWFLAKE_PASSWORD: "{{ secret('SNOWFLAKE_PASSWORD') }}"
+      SNOWFLAKE_ROLE: "{{ secret('SNOWFLAKE_ROLE') }}"
+      SNOWFLAKE_WAREHOUSE: "{{ secret('SNOWFLAKE_WAREHOUSE') }}"
+      SNOWFLAKE_DATABASE: "{{ secret('SNOWFLAKE_DATABASE') }}"
+      SNOWFLAKE_SCHEMA: "{{ secret('SNOWFLAKE_SCHEMA') }}"
+
+    commands:
+      - >-
+        dbt test
+        --project-dir /usr/app
+        --profiles-dir /usr/app
+        --select silver_aapl_daily
+        --exclude assert_fact_preserves_silver
+        --vars '{"start_date": "{{ inputs.start_date }}", "end_date": "{{ inputs.end_date }}"}'
+
+  # --------------------------------------------------
+  # 9. Construir modelo estrella de Gold
+  # --------------------------------------------------
+
+  - id: dbt_run_gold
+    type: io.kestra.plugin.scripts.shell.Commands
+
+    containerImage: pset2-dbt:1.0
+
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+
+    env:
+      SNOWFLAKE_ACCOUNT: "{{ secret('SNOWFLAKE_ACCOUNT') }}"
+      SNOWFLAKE_USER: "{{ secret('SNOWFLAKE_USER') }}"
+      SNOWFLAKE_PASSWORD: "{{ secret('SNOWFLAKE_PASSWORD') }}"
+      SNOWFLAKE_ROLE: "{{ secret('SNOWFLAKE_ROLE') }}"
+      SNOWFLAKE_WAREHOUSE: "{{ secret('SNOWFLAKE_WAREHOUSE') }}"
+      SNOWFLAKE_DATABASE: "{{ secret('SNOWFLAKE_DATABASE') }}"
+      SNOWFLAKE_SCHEMA: "{{ secret('SNOWFLAKE_SCHEMA') }}"
+
+    commands:
+      - >-
+        dbt run
+        --project-dir /usr/app
+        --profiles-dir /usr/app
+        --select dim_date dim_symbol fact_aapl_daily
+
+    retry:
+      type: exponential
+      interval: PT1M
+      maxInterval: PT8M
+      maxAttempts: 6
+      maxDuration: PT30M
+      warningOnRetry: true
+
+  # --------------------------------------------------
+  # 10. Validar modelo estrella de Gold
+  # --------------------------------------------------
+
+  - id: dbt_test_gold
+    type: io.kestra.plugin.scripts.shell.Commands
+
+    containerImage: pset2-dbt:1.0
+
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+
+    env:
+      SNOWFLAKE_ACCOUNT: "{{ secret('SNOWFLAKE_ACCOUNT') }}"
+      SNOWFLAKE_USER: "{{ secret('SNOWFLAKE_USER') }}"
+      SNOWFLAKE_PASSWORD: "{{ secret('SNOWFLAKE_PASSWORD') }}"
+      SNOWFLAKE_ROLE: "{{ secret('SNOWFLAKE_ROLE') }}"
+      SNOWFLAKE_WAREHOUSE: "{{ secret('SNOWFLAKE_WAREHOUSE') }}"
+      SNOWFLAKE_DATABASE: "{{ secret('SNOWFLAKE_DATABASE') }}"
+      SNOWFLAKE_SCHEMA: "{{ secret('SNOWFLAKE_SCHEMA') }}"
+
+    commands:
+      - >-
+        dbt test
+        --project-dir /usr/app
+        --profiles-dir /usr/app
+        --select dim_date dim_symbol fact_aapl_daily
+
+  # --------------------------------------------------
+  # 11. Construir OBT mediante Spark
+  # --------------------------------------------------
+
+  - id: spark_build_obt
+    type: io.kestra.plugin.scripts.shell.Commands
+
+    containerImage: pset2-spark:1.0
+
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+
+    env:
+      SNOWFLAKE_ACCOUNT: "{{ secret('SNOWFLAKE_ACCOUNT') }}"
+      SNOWFLAKE_USER: "{{ secret('SNOWFLAKE_USER') }}"
+      SNOWFLAKE_PASSWORD: "{{ secret('SNOWFLAKE_PASSWORD') }}"
+      SNOWFLAKE_ROLE: "{{ secret('SNOWFLAKE_ROLE') }}"
+      SNOWFLAKE_WAREHOUSE: "{{ secret('SNOWFLAKE_WAREHOUSE') }}"
+      SNOWFLAKE_DATABASE: "{{ secret('SNOWFLAKE_DATABASE') }}"
+
+    commands:
+      - /opt/spark/bin/spark-submit --conf spark.jars.ivy=/tmp/spark-ivy --packages net.snowflake:snowflake-jdbc:4.4.1 /opt/spark/jobs/build_obt.py
+
+# --------------------------------------------------
+# Manejo global de errores
+# --------------------------------------------------
+
+errors:
+  - id: log_pipeline_failure
+    type: io.kestra.plugin.core.log.Log
+    level: ERROR
+    message: |
+      FALLO DEL PIPELINE INGESTA
+
+      Flujo: {{ flow.namespace }}.{{ flow.id }}
+      Ejecucion: {{ execution.id }}
+      Tarea fallida: {{ tasksWithState('FAILED')[0]['taskId'] }}
+      Fecha del registro: {{ taskrun.startDate }}
+      Fecha inicial solicitada: {{ inputs.start_date }}
+      Fecha final solicitada: {{ inputs.end_date }}
+
+      Detalle del error:
+      {{ errorLogs() }}
+
+      Se ha interrumpido el procesamiento normal.
+      Revisar los logs antes de reejecutar el pipeline.
+
+# --------------------------------------------------
+# Programación automática
+# --------------------------------------------------
+
+triggers:
+  - id: daily_schedule
+    type: io.kestra.plugin.core.trigger.Schedule
+    cron: "0 18 * * 1-5"
+    timezone: "America/Guayaquil"
+    allowConcurrent: false
+    recoverMissedSchedules: LAST
+    inputs:
+      start_date: "2010-07-01"
+      end_date: "{{ trigger.date | dateAdd(1, 'DAYS') | date('yyyy-MM-dd') }}"

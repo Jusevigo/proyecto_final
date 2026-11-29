@@ -1,0 +1,29 @@
+id: test_error_handling
+namespace: pset2
+
+tasks:
+  - id: simulate_failure
+    type: io.kestra.plugin.core.execution.Fail
+    errorMessage: "Fallo intencional para validar el manejo de errores."
+
+  - id: subsequent_task
+    type: io.kestra.plugin.core.log.Log
+    message: "Esta tarea no deberia ejecutarse."
+
+errors:
+  - id: log_pipeline_failure
+    type: io.kestra.plugin.core.log.Log
+    level: ERROR
+    message: |
+      FALLO DE PIPELINE INGESTA
+
+      Flujo: {{ flow.namespace }}.{{ flow.id }}
+      Ejecucion: {{ execution.id }}
+      Tarea fallida: {{ tasksWithState('FAILED')[0]['taskId'] }}
+      Fecha del registro: {{ taskrun.startDate }}
+
+      Detalle del error:
+      {{ errorLogs() }}
+
+      Se ha interrumpido el procesamiento normal.
+      Revisar los logs antes de reejecutar el pipeline.

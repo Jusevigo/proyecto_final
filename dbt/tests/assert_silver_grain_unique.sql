@@ -1,0 +1,7 @@
+SELECT
+    SYMBOL,
+    DATE,
+    COUNT(*) AS TOTAL_REGISTROS
+FROM {{ ref('silver_aapl_daily') }}
+GROUP BY SYMBOL, DATE
+HAVING COUNT(*) > 1

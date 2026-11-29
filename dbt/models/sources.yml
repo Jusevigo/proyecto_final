@@ -1,0 +1,31 @@
+version: 2
+
+sources:
+  - name: raw
+    database: PSET2_DB
+    schema: RAW
+    description: "Datos históricos de precios diarios de Apple provenientes de Yahoo Finance."
+    tables:
+      - name: aapl_daily
+        description: "Precios y volumen diarios de AAPL de Yahoo Finance, cargados mediante Kestra."
+        columns:
+          - name: SYMBOL
+            description: "Símbolo bursátil del activo."
+          - name: DATE
+            description: "Fecha de negociación."
+          - name: CLOSE
+            description: "Precio de cierre reportado en el campo Close de Yahoo Finance."
+          - name: SOURCE
+            description: "Fuente de los datos."
+          - name: INGESTED_AT
+            description: "Fecha y hora de ingesta en Snowflake."
+          - name: OPEN
+            description: "Precio de apertura de la sesión."
+          - name: HIGH
+            description: "Precio máximo de la sesión."
+          - name: LOW
+            description: "Precio mínimo de la sesión."
+          - name: ADJ_CLOSE
+            description: "Precio de cierre ajustado reportado por Yahoo Finance."
+          - name: VOLUME
+            description: "Volumen negociado durante la sesión."

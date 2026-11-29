@@ -1,0 +1,14 @@
+version: 2
+
+seeds:
+  - name: nasdaq_trading_calendar
+    description: >
+      Calendario de sesiones bursátiles del NASDAQ generado
+      mediante pandas_market_calendars.
+
+    columns:
+      - name: TRADE_DATE
+        description: "Fecha de una sesión bursátil esperada."
+        data_tests:
+          - not_null
+          - unique
