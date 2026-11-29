@@ -1,0 +1,126 @@
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: kestra
+      POSTGRES_USER: kestra
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Define POSTGRES_PASSWORD en .env}
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kestra -d kestra"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  kestra:
+    image: kestra/kestra:v2.0.7
+    user: "root"
+    command: server standalone
+    volumes:
+      - kestra_data:/app/storage
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./.kestra-wd:/tmp/kestra-wd
+    env_file:
+      - .env_encoded
+    environment:
+      KESTRA_CONFIGURATION: |
+        datasources:
+          postgres:
+            url: jdbc:postgresql://postgres:5432/kestra
+            driverClassName: org.postgresql.Driver
+            username: kestra
+            password: ${POSTGRES_PASSWORD:?Define POSTGRES_PASSWORD en .env}
+        kestra:
+          plugins:
+            configurations:
+              - type: io.kestra.plugin.scripts.runner.docker.Docker
+                values:
+                  volumeEnabled: true
+          server:
+            basic-auth:
+              username: ${KESTRA_BASIC_AUTH_USERNAME:-admin@kestra.io}
+              password: ${KESTRA_BASIC_AUTH_PASSWORD:?Define KESTRA_BASIC_AUTH_PASSWORD en .env}
+          repository:
+            type: postgres
+          storage:
+            type: local
+            local:
+              base-path: "/app/storage"
+          queue:
+            type: postgres
+          tasks:
+            tmp-dir:
+              path: /tmp/kestra-wd/tmp
+          url: http://localhost:8080/
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  spark:
+    build:
+      context: ./spark
+      dockerfile: Dockerfile
+    image: pset2-spark:1.0
+    working_dir: /opt/spark/jobs
+    env_file:
+      - .env
+    command: ["bash", "-lc", "tail -f /dev/null"]
+    restart: unless-stopped
+
+  dbt:
+    build:
+      context: ./dbt
+      dockerfile: Dockerfile
+    image: pset2-dbt:1.0
+    working_dir: /usr/app
+    env_file:
+      - .env
+    command: ["tail", "-f", "/dev/null"]
+    restart: unless-stopped
+
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v3.10.0
+    environment:
+      MLFLOW_SERVER_ALLOWED_HOSTS: "mlflow:5000,localhost:5000,127.0.0.1:5000"
+    command:
+      - mlflow
+      - server
+      - --host
+      - "0.0.0.0"
+      - --port
+      - "5000"
+      - --backend-store-uri
+      - sqlite:////mlflow/mlflow.db
+      - --serve-artifacts
+      - --artifacts-destination
+      - /mlflow/artifacts
+    ports:
+      - "127.0.0.1:5000:5000"
+    volumes:
+      - mlflow_data:/mlflow
+    restart: unless-stopped
+
+  api:
+    image: ghcr.io/jusevigo/proyecto_final-api:d90cb8344b15f160400c0fa2268d5bd052af9bb6
+    environment:
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      SNOWFLAKE_ACCOUNT: ${SNOWFLAKE_ACCOUNT:?Define SNOWFLAKE_ACCOUNT en .env}
+      SNOWFLAKE_USER: ${SNOWFLAKE_USER:?Define SNOWFLAKE_USER en .env}
+      SNOWFLAKE_PASSWORD: ${SNOWFLAKE_PASSWORD:?Define SNOWFLAKE_PASSWORD en .env}
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      - mlflow
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  kestra_data:
+  mlflow_data:
+    external: true
+    name: ${MLFLOW_VOLUME_NAME:-pset3-repro_mlflow_data}
