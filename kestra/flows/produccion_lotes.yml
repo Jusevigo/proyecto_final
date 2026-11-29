@@ -1,0 +1,37 @@
+id: produccion_lotes
+namespace: pset4
+description: Puntua un lote historico en la API y evalua las etiquetas disponibles al corte.
+
+inputs:
+  - id: lote
+    type: INT
+    defaults: 1
+
+  - id: fecha_simulada
+    type: DATE
+    defaults: "2023-11-30"
+
+  - id: escenario
+    type: SELECT
+    values:
+      - original_v1
+      - deriva_vol_hist_20_x2
+    defaults: original_v1
+
+tasks:
+  - id: procesar_lote
+    type: io.kestra.plugin.core.http.Request
+    uri: http://api:8000/interno/lotes
+    method: POST
+    contentType: application/json
+    timeout: PT5M
+    options:
+      timeout:
+        connectTimeout: PT10S
+        readIdleTimeout: PT4M
+    body: |
+      {
+        "lote": {{ inputs.lote }},
+        "fecha_simulada": "{{ inputs.fecha_simulada }}",
+        "escenario": "{{ inputs.escenario }}"
+      }

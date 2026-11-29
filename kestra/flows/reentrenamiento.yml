@@ -1,0 +1,119 @@
+id: reentrenamiento
+namespace: pset4
+description: Verifica el disparador del lote 8 y controla la promocion con revision humana.
+
+inputs:
+  - id: solo_verificar
+    type: BOOL
+    defaults: true
+
+tasks:
+  - id: entrenar_y_registrar
+    type: io.kestra.plugin.core.http.Request
+    uri: http://api:8000/interno/reentrenamiento/lote8
+    method: POST
+    contentType: application/json
+    timeout: PT12M
+    options:
+      timeout:
+        connectTimeout: PT10S
+        readIdleTimeout: PT10M
+      retryOnStatusCodesByMethod:
+        POST: []
+      retryableTransportFailureMethods: []
+    body: |
+      {
+        "execution_id": "{{ execution.id }}",
+        "solo_verificar": {{ inputs.solo_verificar }}
+      }
+
+  - id: evidencia_disparador
+    type: io.kestra.plugin.core.log.Log
+    runIf: "{{ (outputs.entrenar_y_registrar.body | jq('.modo') | first) != 'nuevo' }}"
+    message: "{{ outputs.entrenar_y_registrar.body }}"
+
+  - id: asignar_challenger
+    type: io.kestra.plugin.core.http.Request
+    runIf: "{{ (outputs.entrenar_y_registrar.body | jq('.modo') | first) == 'nuevo' }}"
+    uri: http://mlflow:5000/api/2.0/mlflow/registered-models/alias
+    method: POST
+    contentType: application/json
+    body: |
+      {
+        "name": "alerta-volatilidad-aapl-modelo",
+        "alias": "challenger",
+        "version": "{{ outputs.entrenar_y_registrar.body | jq('.version') | first }}"
+      }
+
+  - id: presentar_comparacion
+    type: io.kestra.plugin.core.log.Log
+    runIf: "{{ (outputs.entrenar_y_registrar.body | jq('.modo') | first) == 'nuevo' }}"
+    message: "{{ outputs.entrenar_y_registrar.body }}"
+
+  - id: revision_humana
+    type: io.kestra.plugin.core.flow.Pause
+    runIf: "{{ (outputs.entrenar_y_registrar.body | jq('.modo') | first) == 'nuevo' }}"
+    onResume:
+      - id: decision
+        type: SELECT
+        description: Decision sobre la promocion del challenger.
+        values:
+          - rechazar
+          - aprobar
+        required: true
+      - id: motivo
+        type: STRING
+        description: Justificacion de la decision.
+        required: true
+
+  - id: champion_antes_de_decidir
+    type: io.kestra.plugin.core.http.Request
+    runIf: "{{ (outputs.entrenar_y_registrar.body | jq('.modo') | first) == 'nuevo' }}"
+    uri: "http://mlflow:5000/api/2.0/mlflow/registered-models/alias?name=alerta-volatilidad-aapl-modelo&alias=champion"
+    method: GET
+
+  - id: mover_champion
+    type: io.kestra.plugin.core.http.Request
+    runIf: >-
+      {{ (outputs.entrenar_y_registrar.body | jq('.modo') | first) == 'nuevo'
+         and outputs.revision_humana.onResume.decision == 'aprobar'
+         and (outputs.entrenar_y_registrar.body | jq('.elegibilidad.elegible == true') | first) == true
+         and (outputs.champion_antes_de_decidir.body | jq('.model_version.run_id') | first) == 'a8e534f4bdb442e784182ef2aa660bf8' }}
+    uri: http://mlflow:5000/api/2.0/mlflow/registered-models/alias
+    method: POST
+    contentType: application/json
+    body: |
+      {
+        "name": "alerta-volatilidad-aapl-modelo",
+        "alias": "champion",
+        "version": "{{ outputs.entrenar_y_registrar.body | jq('.version') | first }}"
+      }
+
+  - id: consultar_champion
+    type: io.kestra.plugin.core.http.Request
+    runIf: "{{ (outputs.entrenar_y_registrar.body | jq('.modo') | first) == 'nuevo' }}"
+    uri: "http://mlflow:5000/api/2.0/mlflow/registered-models/alias?name=alerta-volatilidad-aapl-modelo&alias=champion"
+    method: GET
+
+  - id: registrar_decision
+    type: io.kestra.plugin.core.http.Request
+    runIf: "{{ (outputs.entrenar_y_registrar.body | jq('.modo') | first) == 'nuevo' }}"
+    uri: http://mlflow:5000/api/2.0/mlflow/runs/set-tag
+    method: POST
+    contentType: application/json
+    body: |
+      {
+        "run_id": "{{ outputs.entrenar_y_registrar.body | jq('.run_id') | first }}",
+        "key": "decision_promocion",
+        "value": "{% if outputs.revision_humana.onResume.decision == 'rechazar' %}rechazada_en_revision_humana{% elseif (outputs.entrenar_y_registrar.body | jq('.elegibilidad.elegible == true') | first) == true and (outputs.champion_antes_de_decidir.body | jq('.model_version.run_id') | first) == 'a8e534f4bdb442e784182ef2aa660bf8' and (outputs.consultar_champion.body | jq('.model_version.run_id') | first) == (outputs.entrenar_y_registrar.body | jq('.run_id') | first) %}aprobada_en_revision_humana{% else %}promocion_bloqueada{% endif %}"
+      }
+
+  - id: evidencia_decision
+    type: io.kestra.plugin.core.log.Log
+    runIf: "{{ (outputs.entrenar_y_registrar.body | jq('.modo') | first) == 'nuevo' }}"
+    message: >-
+      Decision solicitada: {{ outputs.revision_humana.onResume.decision }}.
+      Motivo: {{ outputs.revision_humana.onResume.motivo }}.
+      Elegibilidad: {{ outputs.entrenar_y_registrar.body | jq('.elegibilidad') | first }}.
+      Run candidato: {{ outputs.entrenar_y_registrar.body | jq('.run_id') | first }}.
+      Champion final: {{ outputs.consultar_champion.body }}.

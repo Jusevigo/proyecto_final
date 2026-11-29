@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Construir la imagen de la API
-        run: docker build -t pset4-api:ci ./api
+        run: docker build -f api/Dockerfile -t pset4-api:ci .
 
       - name: Ejecutar pytest dentro de la imagen
         run: |

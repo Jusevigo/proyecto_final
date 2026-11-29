@@ -1,0 +1,54 @@
+id: monitoreo
+namespace: pset4
+description: Evalua deriva y desempeno de un lote auditado y registra alertas en Snowflake.
+
+inputs:
+  - id: lote
+    type: INT
+    defaults: 8
+
+  - id: fecha_simulada
+    type: DATE
+    defaults: "2026-09-23"
+
+  - id: escenario
+    type: SELECT
+    values:
+      - original_v1
+      - deriva_vol_hist_20_x2
+    defaults: original_v1
+
+tasks:
+  - id: calcular_monitoreo
+    type: io.kestra.plugin.core.http.Request
+    uri: http://api:8000/interno/monitoreo
+    method: POST
+    contentType: application/json
+    timeout: PT5M
+    options:
+      timeout:
+        connectTimeout: PT10S
+        readIdleTimeout: PT4M
+    body: |
+      {
+        "lote": {{ inputs.lote }},
+        "fecha_simulada": "{{ inputs.fecha_simulada }}",
+        "escenario": "{{ inputs.escenario }}"
+      }
+
+  - id: registrar_resultado
+    type: io.kestra.plugin.core.log.Log
+    message: "{{ outputs.calcular_monitoreo.body }}"
+
+  - id: verificar_reentrenamiento_lote8
+    type: io.kestra.plugin.core.flow.Subflow
+    runIf: >-
+      {{ inputs.lote == 8
+         and inputs.escenario == 'original_v1'
+         and (outputs.calcular_monitoreo.body | jq('.fecha_simulada') | first) == '2026-09-23' }}
+    namespace: pset4
+    flowId: reentrenamiento
+    inputs:
+      solo_verificar: false
+    wait: true
+    transmitFailed: true
