@@ -22,6 +22,10 @@ from api.esquemas import SolicitudPrediccion
 from api.monitoreo import router as router_monitoreo
 from api.reentrenamiento import router as router_reentrenamiento
 
+from pathlib import Path
+
+from fastapi import Request
+
 logger = logging.getLogger("uvicorn.error")
 
 NOMBRE_MODELO = "alerta-volatilidad-aapl-modelo"
@@ -72,6 +76,40 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="Alerta de volatilidad de AAPL", lifespan=lifespan)
 app.include_router(router_monitoreo)
 app.include_router(router_reentrenamiento)
+
+@app.middleware("http")
+async def registrar_solicitud_batch(request: Request, call_next):
+    if request.method != "POST" or request.url.path != "/interno/lotes":
+        return await call_next(request)
+
+    inicio = perf_counter()
+    estado = 500
+    try:
+        respuesta = await call_next(request)
+        estado = respuesta.status_code
+        return respuesta
+    finally:
+        evento = {
+            "lote": request.headers.get("X-PSet4-Lote"),
+            "escenario": request.headers.get("X-PSet4-Escenario"),
+            "fecha_simulada": request.headers.get("X-PSet4-Corte"),
+            "estado_http": estado,
+            "latencia_http_ms": (perf_counter() - inicio) * 1000,
+        }
+        ruta = Path(
+            os.getenv(
+                "RUTA_TELEMETRIA_BATCH",
+                "/app/telemetria/solicitudes_batch.jsonl",
+            )
+        )
+        try:
+            ruta.parent.mkdir(parents=True, exist_ok=True)
+            with ruta.open("a", encoding="utf-8") as archivo:
+                archivo.write(json.dumps(evento) + "\n")
+        except OSError:
+            logging.getLogger("uvicorn.error").exception(
+                "No se pudo guardar la telemetria de la solicitud batch."
+            )
 
 def puntuar(modelo_cargado, solicitudes):
     entradas = pd.DataFrame(

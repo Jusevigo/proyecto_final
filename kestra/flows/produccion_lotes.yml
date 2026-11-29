@@ -23,6 +23,10 @@ tasks:
     type: io.kestra.plugin.core.http.Request
     uri: http://api:8000/interno/lotes
     method: POST
+    headers:
+      X-PSet4-Lote: "{{ inputs.lote }}"
+      X-PSet4-Escenario: "{{ inputs.escenario }}"
+      X-PSet4-Corte: "{{ inputs.fecha_simulada }}"
     contentType: application/json
     timeout: PT5M
     options:
@@ -35,3 +39,14 @@ tasks:
         "fecha_simulada": "{{ inputs.fecha_simulada }}",
         "escenario": "{{ inputs.escenario }}"
       }
+
+  - id: monitorear_lote
+    type: io.kestra.plugin.core.flow.Subflow
+    namespace: pset4
+    flowId: monitoreo
+    inputs:
+      lote: "{{ inputs.lote }}"
+      fecha_simulada: "{{ inputs.fecha_simulada }}"
+      escenario: "{{ inputs.escenario }}"
+    wait: true
+    transmitFailed: true
